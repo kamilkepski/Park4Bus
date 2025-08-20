@@ -11,7 +11,7 @@ import SwiftUI
 struct Park4BusApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            WelcomeView()
         }
     }
 }
